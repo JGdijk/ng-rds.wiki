@@ -35,7 +35,7 @@ The **where()** and **orWhere()** function also except a **callback function** o
         })
         .get(); 
 
-The **whereHas()** function also accepts a **callback function** as second argument
+The **whereHas()** function also accepts a **callback function** as second argument:
 
     taskRds
         .whereHas('RelationName', (callback: WhereCallBack) => { callback
@@ -44,6 +44,6 @@ The **whereHas()** function also accepts a **callback function** as second argum
         .get(); 
 
 
-All the where functions can be used **in combination with** the **update()** or **remove()** functions
+All the where functions can be used **in combination with** the **update()** or **remove()** functions:
 
     taskRds.where('id', '=', 1).remove(); // will only remove the task with id 1
