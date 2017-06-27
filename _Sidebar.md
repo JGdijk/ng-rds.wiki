@@ -12,6 +12,6 @@
 
 **Relations**
 
-*[Setup](https://github.com/JGdijk/ng-rds/wiki/Setup-Relations)
-*[Retrieving](https://github.com/JGdijk/ng-rds/wiki/Retrieving-the-relation)
-*[Attaching Detaching](https://github.com/JGdijk/ng-rds/wiki/Attaching---Detaching)
+* [Setup](https://github.com/JGdijk/ng-rds/wiki/Setup-Relations)
+* [Retrieving](https://github.com/JGdijk/ng-rds/wiki/Retrieving-the-relation)
+* [Attaching Detaching](https://github.com/JGdijk/ng-rds/wiki/Attaching---Detaching)
