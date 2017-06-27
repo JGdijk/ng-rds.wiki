@@ -38,7 +38,7 @@ The **where()** and **orWhere()** function also except a **callback function** o
 The **whereHas()** function also accepts a **callback function** as second argument:
 
     taskRds
-        .whereHas('RelationName', (callback: WhereCallBack) => { callback
+        .whereHas('RelationName', (callback: WhereHasCallback) => { callback
             .where('id', '<', 3).whereNotNull('name')... 
         })
         .get(); 
