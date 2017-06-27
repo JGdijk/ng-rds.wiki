@@ -35,4 +35,4 @@ To finish the setup add the ModelConfigs to the service:
     
     }
 
-You are now ready to use your defined Models
+You are now ready to use your defined Models.
