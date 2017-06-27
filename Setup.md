@@ -21,7 +21,7 @@ Secondly you create a Model Config of the class made to configure the different 
 
 * **model**: the class that is extending on Model.
 * **primaryKey**: the property of your model that is the primary key.
-* **relations**: the relations with other models (see below).
+* **relations**: the relations with other models (see relations section).
 
 To finish the setup add the ModelConfigs to the service:
 
