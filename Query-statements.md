@@ -30,7 +30,7 @@ _*They are placed before one of the retrieving functions:_
 The **where()** and **orWhere()** function also except a **callback function** on which all the where functions can be applied:
 
     taskRds
-        .where((callback: WhereCallBack) => { callback
+        .where((callback: WhereCallback) => { callback
             .where('id', '<', 3).whereNotNull('name')... 
         })
         .get(); 
