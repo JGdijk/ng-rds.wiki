@@ -4,6 +4,7 @@ To retrieve the models you can use one of the following functions:
 * **get([id1, id2])** // optional the desired id's
 * **getIds()** // retrieves all the ids of the related data
 * **first([id1, id2])** // optional the desired id's
+* **count()** //counts the related data
 
 find() and first() will return a **single object**, get() will always return an **array**.
 
